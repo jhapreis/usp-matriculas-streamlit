@@ -174,5 +174,25 @@
                 "16h20 - 18h00"
             ]
         ]
+    },
+    {
+        "id": "7600040",
+        "codigo": "7600040",
+        "nome": "Mecânica Clássica B",
+        "categoria": "Opcional",
+        "grupo_exclusivo": null,
+        "creditos": 4,
+        "docente": "Tereza Cristina da Rocha Mendes",
+        "local": "Anfi Prof. Panepucci",
+        "horarios": [
+            [
+                "Seg",
+                "16h20 - 18h00"
+            ],
+            [
+                "Qua",
+                "16h20 - 18h00"
+            ]
+        ]
     }
 ]
